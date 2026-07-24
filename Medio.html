@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="styles/juego.css">
+<title>Juego del Ahorcado</title>
+<style>
+    body{
+        background-image: url('Img/Medio2.png');
+    }
+</style>
+</head>
+<body>
+    <div id="particles"></div>
+    <div class="contenedor-princ">
+        <div class="dificultad">
+            <h1>DIFICULTAD MEDIO</h1>
+            <p>¡Adivina la palabra antes de que sea demasiado tarde!</p>
+        </div>
+
+        <div class="contenedor-juego">
+            <div class="panel-iz">
+                <div class="contenedor-dib">
+                    <canvas id="canvas" width="400" height="420"></canvas>
+                </div>
+
+                <div class="contenedor-letrasUs">
+                    <h3 class="stat-texto">Letras Usadas</h3>
+                    <div class="letras-usadas" id="usedLetters">Ninguna letra usada aún</div>
+                </div>
+                
+            </div>
+
+            <div class="panel-de">
+                <div class="contenedor-palabra">
+                    <div class="palabra" id="wordDisplay">_ _ _ _</div>
+                    <div class="status-message" id="statusMsg"></div>
+                </div>
+
+                <div class="contenedor-tecla">
+                    <div class="teclado" id="keyboard"></div>
+                </div>
+
+                <div class="stats-jugador">
+                    <div class="stat-base">
+                        <span class="stat-texto">Intentos restantes</span>
+                        <span class="stat-valor" id="remaining">6</span>
+                    </div>
+                    <div class="stat-base">
+                        <span class="stat-texto">Partidas ganadas</span>
+                        <span class="stat-valor" id="gamesWon">0</span>
+                    </div>
+                    <div class="stat-base">
+                        <span class="stat-texto">Partidas jugadas</span>
+                        <span class="stat-valor" id="gamesPlayed">0</span>
+                    </div>
+                </div>
+
+                <div class="contenedor-botones">
+                    <input id="guessInput" type="text" placeholder="Escribe la palabra completa" />
+                    <button id="tryWordBtn" class="btn btn-probar">Probar</button>
+                    <button id="resetBtn" class="btn btn-nuepa">Nueva Partida</button>
+                    <a href="niveles.html"><button class="btn btn-regresar">Eligir Nivel</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script/script2.js"></script>
+    <script src="script/script1.js"></script>
+</body>
+</html>
